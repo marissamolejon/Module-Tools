@@ -6,4 +6,4 @@ set -euo pipefail
 # The output should contain 6 lines.
 
  
-sed '/[0-9]/d' input.txtv
+sed '/[0-9]/d' input.txt
